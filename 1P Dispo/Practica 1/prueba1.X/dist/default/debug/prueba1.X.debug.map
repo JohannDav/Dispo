@@ -6,7 +6,7 @@ Linker command line:
   --edf=C:\Program Files\Microchip\xc8\v3.10\pic\dat\20250813170317_en.msgs \
   -cs -h+dist/default/debug\prueba1.X.debug.sym \
   --cmf=dist/default/debug\prueba1.X.debug.cmf -z -Q18F4550 \
-  -oC:\Users\jdqg2\AppData\Local\Temp\xcAs6ow.0\driver_tmp_3.o \
+  -oC:\Users\jdqg2\AppData\Local\Temp\xcAsj7s.0\driver_tmp_3.o \
   --fixupoverflow=error -ver=XC8 PIC(R) Assembler --fixupoverflow=lstwarn \
   -Mdist/default/debug/prueba1.X.debug.map -E1 -ACODE=00h-07FFFh \
   -ACONST=00h-07FFFh -ASMALLCONST=0800h-08FFhx120 \
@@ -26,7 +26,7 @@ Machine type is 18F4550
 
                 Name                               Link     Load   Length Selector   Space Scale
 build/default/debug/main.o
-                __absolute__                          0        0       12        0       0
+                __absolute__                          0        0       30        0       0
 
 TOTAL           Name                               Link     Load   Length     Space
         CLASS   CODE           
@@ -72,7 +72,7 @@ TOTAL           Name                               Link     Load   Length     Sp
         CLASS   EEDATA         
 
         CLASS   UNCLASSED
-                __absolute__                          0        0       12         0
+                __absolute__                          0        0       30         0
 
 
 SEGMENTS        Name                           Load    Length   Top    Selector   Space  Class
@@ -90,12 +90,12 @@ UNUSED ADDRESS RANGES
         BANK5            500-5FF          100
         BANK6            600-6FF          100
         BANK7            700-7FF          100
-        BIGRAM           12-7FF          7EE
+        BIGRAM           30-7FF          7D0
         BIGSFR           F60-FFF           A0
-        CODE             12-7FFF         7FEE
-        COMRAM           12-5F           4E
+        CODE             30-7FFF         7FD0
+        COMRAM           30-5F           30
         CONFIG           300000-30000D            E
-        CONST            12-7FFF         7FEE
+        CONST            30-7FFF         7FD0
         EEDATA           F00000-F000FF          100
         IDLOC            200000-200007            8
         MEDIUMCONST      800-7FFF         7800
@@ -105,6 +105,6 @@ UNUSED ADDRESS RANGES
 
                                   Symbol Table
 
-__H__absolute__ __absolute__ 12  __Hspace_0      (abs)        12
+__H__absolute__ __absolute__ 30  __Hspace_0      (abs)        30
 __L__absolute__ __absolute__ 00  __Lspace_0      (abs)        00
 isa$std         (abs)        01  isa$xinst       (abs)        00

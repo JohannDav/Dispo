@@ -12,7 +12,7 @@
 # in delta units.  Any other numeric values are decimal.
 %PSECTS
 $build/default/debug/main.o
-__absolute__ - 0 0 0 12 1 1
+__absolute__ - 0 0 0 30 1 1
 # %UNUSED Section
 # This section enumerates the unused ranges of each CLASS. Each entry
 # is described on a single line as follows:
@@ -29,13 +29,13 @@ BANK4 400-4FF 1
 BANK5 500-5FF 1
 BANK6 600-6FF 1
 BANK7 700-7FF 1
-CONST 12-7FFF 1
+CONST 30-7FFF 1
 IDLOC 200000-200007 1
 SMALLCONST 800-7FFF 1
-CODE 12-7FFF 1
-BIGRAM 12-7FF 1
+CODE 30-7FFF 1
+BIGRAM 30-7FF 1
 BIGSFR F60-FFF 1
-COMRAM 12-5F 1
+COMRAM 30-5F 1
 CONFIG 300000-30000D 1
 EEDATA F00000-F000FF 1
 MEDIUMCONST 800-7FFF 1
@@ -53,15 +53,30 @@ MEDIUMCONST 800-7FFF 1
 # All other numeric values are in decimal.
 %LINETAB
 $build/default/debug/main.o
-0 __absolute__ ABS >22:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
-2 __absolute__ ABS >24:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
-4 __absolute__ ABS >26:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
-6 __absolute__ ABS >27:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
-8 __absolute__ ABS >29:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
-A __absolute__ ABS >31:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
-C __absolute__ ABS >33:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
-E __absolute__ ABS >36:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
-10 __absolute__ ABS >38:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueba1.X\main.s
+0 __absolute__ ABS >13:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+2 __absolute__ ABS >14:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+4 __absolute__ ABS >15:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+6 __absolute__ ABS >16:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+8 __absolute__ ABS >17:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+A __absolute__ ABS >18:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+C __absolute__ ABS >20:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+E __absolute__ ABS >21:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+10 __absolute__ ABS >22:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+12 __absolute__ ABS >24:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+14 __absolute__ ABS >25:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+16 __absolute__ ABS >26:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+18 __absolute__ ABS >28:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+1A __absolute__ ABS >29:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+1C __absolute__ ABS >30:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+1E __absolute__ ABS >32:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+20 __absolute__ ABS >33:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+22 __absolute__ ABS >34:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+24 __absolute__ ABS >36:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+26 __absolute__ ABS >37:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+28 __absolute__ ABS >38:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+2A __absolute__ ABS >40:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+2C __absolute__ ABS >41:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
+2E __absolute__ ABS >42:C:\Users\jdqg2\.ssh\Dispo\1P Dispo\Practica 1\prueba1.X\main.s
 # %SYMTAB Section
 # An enumeration of all symbols in the program.
 # The beginning of the section is indicated by %SYMTAB.
@@ -74,12 +89,12 @@ E __absolute__ ABS >36:C:\Users\jdqg2\.ssh\Dispo\Primer Parcial\Practica 1\prueb
 # was defined in a psect then <psect> will be "-". File-name
 # is the name of the object file in which the symbol was defined.
 %SYMTAB
-__Hspace_0 12 0 ABS 0 - -
+__Hspace_0 30 0 ABS 0 - -
 __L__absolute__ 0 0 ABS 0 __absolute__ -
 isa$xinst 0 0 ABS 0 - build/default/debug/main.o
 isa$std 1 0 ABS 0 - build/default/debug/main.o
 __Lspace_0 0 0 ABS 0 - -
-__H__absolute__ 12 0 ABS 0 __absolute__ -
+__H__absolute__ 30 0 ABS 0 __absolute__ -
 # %SPLITSTAB Section
 # This section enumerates all the psect splits performed by the assembler.
 # The beginning of the section is indicated by %SPLITSTAB.
