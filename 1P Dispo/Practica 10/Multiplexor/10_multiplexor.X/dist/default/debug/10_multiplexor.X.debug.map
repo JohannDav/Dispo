@@ -6,7 +6,7 @@ Linker command line:
   --edf=C:\Program Files\Microchip\xc8\v3.10\pic\dat\20250813170317_en.msgs \
   -cs -h+dist/default/debug\10_multiplexor.X.debug.sym \
   --cmf=dist/default/debug\10_multiplexor.X.debug.cmf -z -Q18F4550 \
-  -oC:\Users\jdqg2\AppData\Local\Temp\xcAs9r8.0\driver_tmp_3.o \
+  -oC:\Users\jdqg2\AppData\Local\Temp\xcAsr7c.0\driver_tmp_3.o \
   --fixupoverflow=error -ver=XC8 PIC(R) Assembler --fixupoverflow=lstwarn \
   -Mdist/default/debug/10_multiplexor.X.debug.map -E1 -ACODE=00h-07FFFh \
   -ACONST=00h-07FFFh -ASMALLCONST=0800h-08FFhx120 \
@@ -27,7 +27,7 @@ Machine type is 18F4550
                 Name                               Link     Load   Length Selector   Space Scale
 build/default/debug/10_multiplexor.o
                 config                           300000   300000        E        0       4
-                CODE                                  0        0      154        0       0
+                CODE                                  0        0      17C        0       0
 
 TOTAL           Name                               Link     Load   Length     Space
         CLASS   CODE           
@@ -74,7 +74,7 @@ TOTAL           Name                               Link     Load   Length     Sp
                 config                           300000   300000        E         4
 
         CLASS   UNCLASSED
-                CODE                                  0        0      154         0
+                CODE                                  0        0      17C         0
 
 
 SEGMENTS        Name                           Load    Length   Top    Selector   Space  Class
@@ -92,11 +92,11 @@ UNUSED ADDRESS RANGES
         BANK5            000500-0005FF              100
         BANK6            000600-0006FF              100
         BANK7            000700-0007FF              100
-        BIGRAM           000154-0007FF              6AC
+        BIGRAM           00017C-0007FF              684
         BIGSFR           000F60-000FFF               A0
-        CODE             000154-007FFF             7EAC
+        CODE             00017C-007FFF             7E84
         COMRAM           000000-00005F               60
-        CONST            000154-007FFF             7EAC
+        CONST            00017C-007FFF             7E84
         EEDATA           F00000-F000FF              100
         IDLOC            200000-200007                8
         MEDIUMCONST      000800-007FFF             7800
@@ -106,26 +106,26 @@ UNUSED ADDRESS RANGES
 
                                   Symbol Table
 
-__HCODE         CODE         000154  __H__absolute__ __absolute__ 000000
-__Hcode         code         000154  __Hconfig       config       30000E
-__Hdata         data         000154  __Hedata        edata        000154
-__Hspace_0      (abs)        000154  __Hspace_1      (abs)        000000
+__HCODE         CODE         00017C  __H__absolute__ __absolute__ 000000
+__Hcode         code         00017C  __Hconfig       config       30000E
+__Hdata         data         00017C  __Hedata        edata        00017C
+__Hspace_0      (abs)        00017C  __Hspace_1      (abs)        000000
 __Hspace_3      (abs)        000000  __Hspace_4      (abs)        60000E
-__Hudata        udata        000154  __Hudata_acs    udata_acs    000154
-__Hudata_bank0  udata_bank0  000154  __Hudata_bank1  udata_bank1  000154
-__Hudata_bank2  udata_bank2  000154  __Hudata_bank3  udata_bank3  000154
-__Hudata_bank4  udata_bank4  000154  __Hudata_bank5  udata_bank5  000154
-__Hudata_bank6  udata_bank6  000154  __Hudata_bank7  udata_bank7  000154
+__Hudata        udata        00017C  __Hudata_acs    udata_acs    00017C
+__Hudata_bank0  udata_bank0  00017C  __Hudata_bank1  udata_bank1  00017C
+__Hudata_bank2  udata_bank2  00017C  __Hudata_bank3  udata_bank3  00017C
+__Hudata_bank4  udata_bank4  00017C  __Hudata_bank5  udata_bank5  00017C
+__Hudata_bank6  udata_bank6  00017C  __Hudata_bank7  udata_bank7  00017C
 __LCODE         CODE         000000  __L__absolute__ __absolute__ 000000
-__Lcode         code         000154  __Lconfig       config       000000
-__Ldata         data         000154  __Ledata        edata        000154
+__Lcode         code         00017C  __Lconfig       config       000000
+__Ldata         data         00017C  __Ledata        edata        00017C
 __Lspace_0      (abs)        000000  __Lspace_1      (abs)        000000
 __Lspace_3      (abs)        000000  __Lspace_4      (abs)        000000
-__Ludata        udata        000154  __Ludata_acs    udata_acs    000154
-__Ludata_bank0  udata_bank0  000154  __Ludata_bank1  udata_bank1  000154
-__Ludata_bank2  udata_bank2  000154  __Ludata_bank3  udata_bank3  000154
-__Ludata_bank4  udata_bank4  000154  __Ludata_bank5  udata_bank5  000154
-__Ludata_bank6  udata_bank6  000154  __Ludata_bank7  udata_bank7  000154
+__Ludata        udata        00017C  __Ludata_acs    udata_acs    00017C
+__Ludata_bank0  udata_bank0  00017C  __Ludata_bank1  udata_bank1  00017C
+__Ludata_bank2  udata_bank2  00017C  __Ludata_bank3  udata_bank3  00017C
+__Ludata_bank4  udata_bank4  00017C  __Ludata_bank5  udata_bank5  00017C
+__Ludata_bank6  udata_bank6  00017C  __Ludata_bank7  udata_bank7  00017C
 __S0            (abs)        000000  __S1            (abs)        000000
 __S3            (abs)        000000  isa$std         (abs)        000001
 isa$xinst       (abs)        000000  
