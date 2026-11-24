@@ -1,0 +1,8 @@
+[PROJECTS]
+Count=4
+Project0=..\Practica 1\Monitoreo_Un_Bit.mcppi
+Project1=..\Practica 1\MOD_Monitoreo_Un_Bit.mcppi
+Project2=ej_Monitoreo_4bits.mcppi
+Project3=Monitoreo_4bits.mcppi
+[ActiveProject]
+Index=3

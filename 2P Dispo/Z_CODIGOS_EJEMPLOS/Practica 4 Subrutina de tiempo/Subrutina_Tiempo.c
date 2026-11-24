@@ -1,0 +1,23 @@
+// Programa 5 Subrutinas de tiempo
+
+void main() {
+//CONFIGURACIÓN DE REGISTROS
+ADCON0 = 0b00001111 //0X0F
+ASCCON = 0XFF;
+
+// CONFIGURACION DE PUERTOS
+TRISB = 0b00000000 // 0X00
+
+// CICLO WHILE
+while(1)
+{
+ PORTB = 0b00010000;  //PORTB.F4 = 1;
+ DELAY_MS (1000);
+ PORTB = 0b00000000;  //PORTB.F4 = 0;
+ DELAY_MS(1000);
+
+
+} // FIN WHILE
+
+
+} // FIN DE MAIN

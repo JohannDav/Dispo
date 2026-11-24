@@ -1,0 +1,8 @@
+[PROJECTS]
+Count=4
+Project0=..\Practica 2 Monitoreo 4 bits\Monitoreo_4bits.mcppi
+Project1=ej_subrutinas_tiempo.mcppi
+Project2=subrutinas_tiempo.mcppi
+Project3=subrutinas_tiempo_3seg.mcppi
+[ActiveProject]
+Index=3
