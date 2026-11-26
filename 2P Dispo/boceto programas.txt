@@ -1,0 +1,11 @@
+//Configuración de registros
+ADCON0 = 0X00;
+ADCON1 = 0X0F;
+
+CMCON = 0X7;
+
+OSCON = 0XFF;
+
+//Configuración de puertos
+TRISA = 0XFF 	//Todo el puerto A como entradas
+TRISB = 0X00 	//Todo el puerto B como salidas

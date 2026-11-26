@@ -1,4 +1,4 @@
-// Subrutinas de tiempo 3 segundos
+// Subrutinas de tiempo 3 segundos d
 void main() 
 {
  // Configuracion de registros

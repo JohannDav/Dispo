@@ -15,39 +15,29 @@ L_main0:
 ;ej_subrutinas_tiempo.c,12 :: 		PORTB = 0xFF;
 	MOVLW       255
 	MOVWF       PORTB+0 
-;ej_subrutinas_tiempo.c,13 :: 		DELAY_MS (1000);
-	MOVLW       11
-	MOVWF       R11, 0
-	MOVLW       38
+;ej_subrutinas_tiempo.c,13 :: 		DELAY_MS (10);
+	MOVLW       26
 	MOVWF       R12, 0
-	MOVLW       93
+	MOVLW       248
 	MOVWF       R13, 0
 L_main2:
 	DECFSZ      R13, 1, 1
 	BRA         L_main2
 	DECFSZ      R12, 1, 1
 	BRA         L_main2
-	DECFSZ      R11, 1, 1
-	BRA         L_main2
-	NOP
 	NOP
 ;ej_subrutinas_tiempo.c,14 :: 		PORTB = 0X00;
 	CLRF        PORTB+0 
-;ej_subrutinas_tiempo.c,15 :: 		DELAY_MS (1000);
-	MOVLW       11
-	MOVWF       R11, 0
-	MOVLW       38
+;ej_subrutinas_tiempo.c,15 :: 		DELAY_MS (10);
+	MOVLW       26
 	MOVWF       R12, 0
-	MOVLW       93
+	MOVLW       248
 	MOVWF       R13, 0
 L_main3:
 	DECFSZ      R13, 1, 1
 	BRA         L_main3
 	DECFSZ      R12, 1, 1
 	BRA         L_main3
-	DECFSZ      R11, 1, 1
-	BRA         L_main3
-	NOP
 	NOP
 ;ej_subrutinas_tiempo.c,17 :: 		} //Fin while
 	GOTO        L_main0

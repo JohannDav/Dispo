@@ -12,17 +12,15 @@ _main:
 	CLRF        TRISB+0 
 ;subrutinas_tiempo.c,11 :: 		while (1)
 L_main0:
-;subrutinas_tiempo.c,13 :: 		PORTB = 0b00010000;
-	MOVLW       16
+;subrutinas_tiempo.c,13 :: 		PORTB = 0XFF;
+	MOVLW       255
 	MOVWF       PORTB+0 
-;subrutinas_tiempo.c,14 :: 		DELAY_MS (1000000);
-	MOVLW       40
-	MOVWF       R10, 0
-	MOVLW       163
+;subrutinas_tiempo.c,14 :: 		DELAY_MS (1000);
+	MOVLW       11
 	MOVWF       R11, 0
-	MOVLW       1
+	MOVLW       38
 	MOVWF       R12, 0
-	MOVLW       32
+	MOVLW       93
 	MOVWF       R13, 0
 L_main2:
 	DECFSZ      R13, 1, 1
@@ -31,19 +29,16 @@ L_main2:
 	BRA         L_main2
 	DECFSZ      R11, 1, 1
 	BRA         L_main2
-	DECFSZ      R10, 1, 1
-	BRA         L_main2
+	NOP
 	NOP
 ;subrutinas_tiempo.c,15 :: 		PORTB = 0X00;
 	CLRF        PORTB+0 
-;subrutinas_tiempo.c,16 :: 		DELAY_MS (1000000);
-	MOVLW       40
-	MOVWF       R10, 0
-	MOVLW       163
+;subrutinas_tiempo.c,16 :: 		DELAY_MS (1000);
+	MOVLW       11
 	MOVWF       R11, 0
-	MOVLW       1
+	MOVLW       38
 	MOVWF       R12, 0
-	MOVLW       32
+	MOVLW       93
 	MOVWF       R13, 0
 L_main3:
 	DECFSZ      R13, 1, 1
@@ -52,8 +47,7 @@ L_main3:
 	BRA         L_main3
 	DECFSZ      R11, 1, 1
 	BRA         L_main3
-	DECFSZ      R10, 1, 1
-	BRA         L_main3
+	NOP
 	NOP
 ;subrutinas_tiempo.c,19 :: 		} //F W
 	GOTO        L_main0

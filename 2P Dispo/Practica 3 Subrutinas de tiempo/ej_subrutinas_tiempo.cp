@@ -11,9 +11,9 @@ TRISB = 0X00;
 while (1)
 {
  PORTB = 0xFF;
- DELAY_MS (1000);
+ DELAY_MS (10);
  PORTB = 0X00;
- DELAY_MS (1000);
+ DELAY_MS (10);
 
 }
 
