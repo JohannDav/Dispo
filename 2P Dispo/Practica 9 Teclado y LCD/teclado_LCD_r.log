@@ -1,0 +1,11 @@
+0	1	mikroCPIC1618.exe -MSF -DBG -pP18F4550 -DL -O11111114 -fo8 -N"C:\Users\jdqg2\.ssh\Dispo\2P Dispo\Practica 9 Teclado y LCD\teclado_LCD_r.mcppi" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Defs\" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\uses\P18\" -SP"C:\Users\jdqg2\.ssh\Dispo\2P Dispo\Practica 9 Teclado y LCD\" -IP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\uses\P18\" "teclado_LCD_r.c" "__Lib_Math.mcl" "__Lib_MathDouble.mcl" "__Lib_System.mcl" "__Lib_Delays.mcl" "__Lib_CString.mcl" "__Lib_Conversions.mcl" "__Lib_Keypad4x4.mcl" "__Lib_LcdConsts.mcl" "__Lib_Lcd.mcl"	 
+hint: 0	1139	Available RAM: 2027 [bytes], Available ROM: 32768 [bytes]	 
+diagnostics: 0	122	Compilation Started	teclado_LCD_r.c
+diagnostics: 126	123	Compiled Successfully	teclado_LCD_r.c
+diagnostics: 0	127	All files Compiled in 47 ms	 
+hint: 0	1144	Used RAM (bytes): 53 (3%)  Free RAM (bytes): 1974 (97%)	Used RAM (bytes): 53 (3%)  Free RAM (bytes): 1974 (97%)
+hint: 0	1144	Used ROM (bytes): 1002 (3%)  Free ROM (bytes): 31766 (97%)	Used ROM (bytes): 1002 (3%)  Free ROM (bytes): 31766 (97%)
+diagnostics: 0	125	Project Linked Successfully	teclado_LCD_r.mcppi
+diagnostics: 0	128	Linked in 15 ms	 
+diagnostics: 0	129	Project 'teclado_LCD_r.mcppi' completed: 203 ms	 
+diagnostics: 0	103	Finished successfully: 02 dic. 2026, 19:24:06	teclado_LCD_r.mcppi

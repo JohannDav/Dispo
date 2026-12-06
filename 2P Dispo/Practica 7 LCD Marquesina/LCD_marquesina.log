@@ -1,0 +1,11 @@
+0	1	mikroCPIC1618.exe -MSF -DBG -pP18F4550 -DL -O11111114 -fo8 -N"C:\Users\jdqg2\.ssh\Dispo\2P Dispo\Practica 7 LCD Marquesina\LCD_marquesina.mcppi" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Defs\" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\uses\P18\" -SP"C:\Users\jdqg2\.ssh\Dispo\2P Dispo\Practica 7 LCD Marquesina\" -IP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\uses\P18\" "LCD_marquesina.c" "__Lib_Math.mcl" "__Lib_MathDouble.mcl" "__Lib_System.mcl" "__Lib_Delays.mcl" "__Lib_LcdConsts.mcl" "__Lib_Lcd.mcl"	 
+hint: 0	1139	Available RAM: 2027 [bytes], Available ROM: 32768 [bytes]	 
+diagnostics: 0	122	Compilation Started	LCD_marquesina.c
+diagnostics: 68	123	Compiled Successfully	LCD_marquesina.c
+diagnostics: 0	127	All files Compiled in 32 ms	 
+hint: 0	1144	Used RAM (bytes): 46 (2%)  Free RAM (bytes): 1981 (98%)	Used RAM (bytes): 46 (2%)  Free RAM (bytes): 1981 (98%)
+hint: 0	1144	Used ROM (bytes): 715 (2%)  Free ROM (bytes): 32053 (98%)	Used ROM (bytes): 715 (2%)  Free ROM (bytes): 32053 (98%)
+diagnostics: 0	125	Project Linked Successfully	LCD_marquesina.mcppi
+diagnostics: 0	128	Linked in 15 ms	 
+diagnostics: 0	129	Project 'LCD_marquesina.mcppi' completed: 203 ms	 
+diagnostics: 0	103	Finished successfully: 29 nov. 2026, 22:58:42	LCD_marquesina.mcppi
